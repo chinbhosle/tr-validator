@@ -1,0 +1,12 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^$ index.php [L]
+    RewriteRule ^(index|provisional|revaluation|backlog|credits|login)\.php$ - [L,QSA]
+    RewriteRule ^assets/(.*)$ assets/$1 [L,QSA]
+
+    RewriteRule ^(?:config|src|storage|vendor)(?:/|$) - [F,L]
+</IfModule>

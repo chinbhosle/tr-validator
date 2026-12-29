@@ -1,0 +1,14 @@
+DirectoryIndex public/index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^$ public/index.php [L]
+    RewriteRule ^(index|provisional|revaluation|backlog|credits|login)\.php$ public/$1.php [L,QSA]
+    RewriteRule ^assets/(.*)$ public/assets/$1 [L,QSA]
+    RewriteRule ^public/(index|provisional|revaluation|backlog|credits|login)\.php$ public/$1.php [L,QSA]
+    RewriteRule ^public/assets/(.*)$ public/assets/$1 [L,QSA]
+
+    RewriteRule ^(?:config|src|storage|vendor)(?:/|$) - [F,L]
+</IfModule>

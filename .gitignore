@@ -1,0 +1,32 @@
+# Local configuration and authentication
+.env
+.env.*
+auth.json
+passkey.md
+/.user.ini
+/php.ini
+
+# Exam records, credit data and local operating notes
+/storage/*
+!/storage/.gitkeep
+/tmp/
+/output/
+/outputs/
+/uploads/
+/reports/
+/HANDOFF.md
+*.pdf
+*.csv
+*.xls
+*.xlsx
+*.log
+*.txt
+*.zip
+
+# Dependencies and local tools
+/vendor/
+/composer.phar
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
